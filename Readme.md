@@ -1,6 +1,6 @@
 # Ponderada – Planner ROS2 para Culling Games
 
-## Video de explicação nesse [link](#)
+## Video de explicação nesse [link](https://drive.google.com/file/d/14EpOtysGGYy7EPuJ4PUk_NK6KjD3fBwo/view?usp=sharing)
 
 Este pacote `ponderada` implementa dois desafios de navegação para o jogo Culling Games em ROS2.
 
